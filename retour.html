@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Retour de connexion · Le Phil Voyageur</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Connexion en cours…</h1>
+    <p class="sous">Retour vers l'outil de publication du Phil Voyageur</p>
+  </header>
+  <p id="message">Cette page renvoie la réponse du réseau vers l'outil de publication qui tourne sur l'ordinateur
+    du studio (commande <code>npm run connecter</code>).</p>
+  <p><a id="continuer" href="#">Continuer</a> si rien ne se passe.</p>
+  <script>
+    // Renvoie la réponse du réseau (code et état) vers le PC du studio. Le port doit être celui de
+    // commun/config.json → publication.portRetour.
+    var PORT = 8765;
+    var cible = 'http://127.0.0.1:' + PORT + '/retour' + window.location.search;
+    document.getElementById('continuer').href = cible;
+    if (window.location.search) window.location.replace(cible);
+    else document.getElementById('message').textContent = 'Aucune réponse à transmettre : cette page ne sert qu\'au retour de connexion.';
+  </script>
+</main>
+</body>
+</html>

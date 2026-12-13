@@ -1,0 +1,28 @@
+:root {
+  --fond: #f6f1ea;
+  --texte: #1a1412;
+  --doux: #6b5d52;
+  --accent: #8e2c2c;
+  --or: #d9c2a0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font: 17px/1.65 Georgia, 'Times New Roman', serif;
+}
+main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+header { text-align: center; margin-bottom: 48px; }
+h1 { font-size: 2.4rem; font-weight: normal; font-style: italic; margin: 0 0 8px; }
+h2 { font-size: 1.35rem; font-weight: normal; margin: 40px 0 8px; border-bottom: 1px solid var(--or); padding-bottom: 6px; }
+p.sous { color: var(--doux); margin: 0; font-family: system-ui, sans-serif; font-size: 0.95rem; letter-spacing: 0.04em; }
+a { color: var(--accent); }
+nav { text-align: center; font-family: system-ui, sans-serif; font-size: 0.9rem; margin-top: 56px; color: var(--doux); }
+nav a { margin: 0 10px; }
+.comptes { display: flex; gap: 32px; justify-content: center; flex-wrap: wrap; margin: 32px 0; }
+.compte { width: 300px; text-align: center; }
+.compte img { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.compte h3 { font-weight: normal; font-size: 1.3rem; margin: 16px 0 4px; }
+.compte p { margin: 0; color: var(--doux); font-size: 0.95rem; }
+.en { color: var(--doux); font-size: 0.95rem; }
